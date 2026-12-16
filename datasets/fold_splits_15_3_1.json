@@ -1,0 +1,543 @@
+{
+  "protocol": "source3_size_bands_diversity_hash_v1",
+  "num_projects": 19,
+  "split_counts": {
+    "train_projects": 15,
+    "val_projects": 3,
+    "test_project": 1
+  },
+  "folds": {
+    "broadleaf_commerce": {
+      "target_project": "broadleaf_commerce",
+      "train_projects": [
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "mapdb",
+        "mcmmo",
+        "mylyn",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "equinox",
+        "lucene",
+        "orientdb"
+      ],
+      "n_train": 11369,
+      "n_val": 2170,
+      "n_test": 1494
+    },
+    "camel": {
+      "target_project": "camel",
+      "train_projects": [
+        "broadleaf_commerce",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "mapdb",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "lucene",
+        "mcmmo",
+        "mylyn"
+      ],
+      "n_train": 12112,
+      "n_val": 1994,
+      "n_test": 927
+    },
+    "ceylon_ide_eclipse": {
+      "target_project": "ceylon_ide_eclipse",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan"
+      ],
+      "val_projects": [
+        "mcmmo",
+        "pde_ui",
+        "xerces"
+      ],
+      "n_train": 11885,
+      "n_val": 2194,
+      "n_test": 954
+    },
+    "eclipse_jdt_core": {
+      "target_project": "eclipse_jdt_core",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mcmmo",
+        "mylyn",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan"
+      ],
+      "val_projects": [
+        "equinox",
+        "orientdb",
+        "xerces"
+      ],
+      "n_train": 11752,
+      "n_val": 2284,
+      "n_test": 997
+    },
+    "equinox": {
+      "target_project": "equinox",
+      "train_projects": [
+        "broadleaf_commerce",
+        "ceylon_ide_eclipse",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "camel",
+        "eclipse_jdt_core",
+        "mcmmo"
+      ],
+      "n_train": 12540,
+      "n_val": 2174,
+      "n_test": 319
+    },
+    "hazelcast": {
+      "target_project": "hazelcast",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "mcmmo",
+        "pde_ui",
+        "poi"
+      ],
+      "n_train": 10522,
+      "n_val": 2126,
+      "n_test": 2385
+    },
+    "ivy": {
+      "target_project": "ivy",
+      "train_projects": [
+        "broadleaf_commerce",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "jedit",
+        "lucene",
+        "mcmmo",
+        "mylyn",
+        "orientdb",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "camel",
+        "mapdb",
+        "pde_ui"
+      ],
+      "n_train": 12012,
+      "n_val": 2669,
+      "n_test": 352
+    },
+    "jedit": {
+      "target_project": "jedit",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "lucene",
+        "mcmmo",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "eclipse_jdt_core",
+        "mapdb",
+        "poi"
+      ],
+      "n_train": 13088,
+      "n_val": 1633,
+      "n_test": 312
+    },
+    "lucene": {
+      "target_project": "lucene",
+      "train_projects": [
+        "broadleaf_commerce",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "camel",
+        "mcmmo",
+        "pde_ui"
+      ],
+      "n_train": 12026,
+      "n_val": 2668,
+      "n_test": 339
+    },
+    "mapdb": {
+      "target_project": "mapdb",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "eclipse_jdt_core",
+        "mcmmo",
+        "poi"
+      ],
+      "n_train": 13150,
+      "n_val": 1632,
+      "n_test": 251
+    },
+    "mcmmo": {
+      "target_project": "mcmmo",
+      "train_projects": [
+        "broadleaf_commerce",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "camel",
+        "equinox",
+        "hazelcast"
+      ],
+      "n_train": 11152,
+      "n_val": 3631,
+      "n_test": 250
+    },
+    "mylyn": {
+      "target_project": "mylyn",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mcmmo",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "equinox",
+        "hazelcast",
+        "ivy"
+      ],
+      "n_train": 10572,
+      "n_val": 3056,
+      "n_test": 1405
+    },
+    "orientdb": {
+      "target_project": "orientdb",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "equinox",
+        "hazelcast",
+        "jedit",
+        "lucene",
+        "mcmmo",
+        "mylyn",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "eclipse_jdt_core",
+        "ivy",
+        "mapdb"
+      ],
+      "n_train": 11921,
+      "n_val": 1600,
+      "n_test": 1512
+    },
+    "pde_ui": {
+      "target_project": "pde_ui",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mcmmo",
+        "mylyn",
+        "orientdb",
+        "poi",
+        "synapse",
+        "velocity",
+        "xerces"
+      ],
+      "val_projects": [
+        "equinox",
+        "hazelcast",
+        "xalan"
+      ],
+      "n_train": 10115,
+      "n_val": 3427,
+      "n_test": 1491
+    },
+    "poi": {
+      "target_project": "poi",
+      "train_projects": [
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "mapdb",
+        "mcmmo",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "synapse",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "broadleaf_commerce",
+        "equinox",
+        "lucene"
+      ],
+      "n_train": 12496,
+      "n_val": 2152,
+      "n_test": 385
+    },
+    "synapse": {
+      "target_project": "synapse",
+      "train_projects": [
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "hazelcast",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mcmmo",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "velocity",
+        "xalan",
+        "xerces"
+      ],
+      "val_projects": [
+        "broadleaf_commerce",
+        "equinox",
+        "ivy"
+      ],
+      "n_train": 12612,
+      "n_val": 2165,
+      "n_test": 256
+    },
+    "velocity": {
+      "target_project": "velocity",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "xalan"
+      ],
+      "val_projects": [
+        "mcmmo",
+        "mylyn",
+        "xerces"
+      ],
+      "n_train": 12697,
+      "n_val": 2108,
+      "n_test": 228
+    },
+    "xalan": {
+      "target_project": "xalan",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "eclipse_jdt_core",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "mapdb",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity",
+        "xerces"
+      ],
+      "val_projects": [
+        "lucene",
+        "mcmmo",
+        "mylyn"
+      ],
+      "n_train": 12316,
+      "n_val": 1994,
+      "n_test": 723
+    },
+    "xerces": {
+      "target_project": "xerces",
+      "train_projects": [
+        "broadleaf_commerce",
+        "camel",
+        "ceylon_ide_eclipse",
+        "equinox",
+        "hazelcast",
+        "ivy",
+        "jedit",
+        "lucene",
+        "mapdb",
+        "mylyn",
+        "orientdb",
+        "pde_ui",
+        "poi",
+        "synapse",
+        "velocity"
+      ],
+      "val_projects": [
+        "eclipse_jdt_core",
+        "mcmmo",
+        "xalan"
+      ],
+      "n_train": 12610,
+      "n_val": 1970,
+      "n_test": 453
+    }
+  }
+}

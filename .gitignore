@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.bin
+*.npz
+*.parquet
+*.log
+.DS_Store
+.vscode/
+.idea/
+cache/
+checkpoints/
+raw_sources/

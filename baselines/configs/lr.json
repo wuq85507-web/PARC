@@ -1,0 +1,49 @@
+{
+  "method": "lr",
+  "paper_source": "Traditional all-source balanced Logistic Regression baseline on static code metrics",
+  "code_source": "Migrated from C:\\Users\\<USER>\\Desktop\\newidea1\\experiments\\all_source.py & selection.py (not official third-party package)",
+  "code_sha256": {
+    "run.py": "e60081060eec940386785efacbddcb13ab80c7424d45eff0dd8a1ef94173300e",
+    "selection_from_newidea1.py": "26568932b03a30f2e7cf3d1d1a438b0a65b350710ec78c73b97fa2559198e338"
+  },
+  "manifest_path": "C:\\CPDP_Dataset\\processed\\cpdp_expanded_v22\\project_manifest.json",
+  "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+  "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+  "splits_dir": ".\\outputs\\experiment22_target_epochs\\results\\splits",
+  "targets": [
+    "ivy",
+    "jedit",
+    "synapse",
+    "xalan",
+    "camel",
+    "lucene",
+    "poi",
+    "velocity",
+    "xerces",
+    "eclipse_jdt_core",
+    "equinox",
+    "mylyn",
+    "pde_ui",
+    "broadleaf_commerce",
+    "ceylon_ide_eclipse",
+    "hazelcast",
+    "mapdb",
+    "mcmmo",
+    "orientdb"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "c_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "metric_schema": "OSA-60 shared static metrics",
+  "recall_20pct_loc_rule": "Descending continuous score, tie-break (loc, class_uid), greedy prefix cum_loc <= 0.20 * total_loc",
+  "elapsed_sec": 184.33
+}

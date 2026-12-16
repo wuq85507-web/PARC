@@ -1,0 +1,60 @@
+{
+  "method": "sdp_mtf",
+  "runtime": "memory_safe_v1",
+  "identity": {
+    "method": "sdp_mtf",
+    "original_core_sha256": "26e4b6f71abf1af24a0cbbf4c8cd293d9c474974a5a68a15234cb67fa3f3fb73",
+    "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+    "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+    "params": {
+      "manifest": "C:\\CPDP_Dataset\\processed\\cpdp_expanded_v22\\project_manifest.json",
+      "splits_dir": ".\\outputs\\experiment22_target_epochs\\results\\splits",
+      "cache_dir": "C:\\CPDP_Dataset\\processed\\external_baselines_v1\\sdp_mtf",
+      "tca_dim": 160,
+      "sem_dim": 192,
+      "max_seq_len": 256,
+      "epochs": 20,
+      "patience": 5,
+      "batch_size": 64,
+      "lr": 0.001,
+      "lambda_mkmmd": 0.5,
+      "beta_manifold": 0.1,
+      "knn_k": 5,
+      "smoke_test": false
+    }
+  },
+  "status": "complete",
+  "targets": null,
+  "seeds": [
+    42
+  ],
+  "paper_source": "Lei et al. (2024), Electronics 13(13):2439, DOI: 10.3390/electronics13132439",
+  "code_source": "Paper-faithful reconstruction (no official author code published)",
+  "code_sha256": {
+    "run.py": "3d17fa1dfab9d1924412bf4c08dca451f87fc09aea99eeed9e00da02ee588f3e"
+  },
+  "manifest_path": "C:\\CPDP_Dataset\\processed\\cpdp_expanded_v22\\project_manifest.json",
+  "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+  "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+  "splits_dir": ".\\outputs\\experiment22_target_epochs\\results\\splits",
+  "stat_dim": 160,
+  "sem_dim": 192,
+  "fused_dim": 352,
+  "dan_layers": [
+    256,
+    192,
+    128
+  ],
+  "mkmmd_layers": 3,
+  "manifold_graph": "symmetric_knn_cosine_k=5",
+  "unified_tca_space_for_val": true,
+  "n_osa_input_metrics": 12,
+  "lambda_mkmmd": 0.5,
+  "beta_manifold": 0.1,
+  "epochs": 20,
+  "batch_size": 64,
+  "lr": 0.001,
+  "smoke_test": false,
+  "recall_20pct_loc_rule": "Descending continuous score, tie-break (loc, class_uid), greedy prefix cum_loc <= 0.20 * total_loc",
+  "elapsed_sec": 2444.31
+}

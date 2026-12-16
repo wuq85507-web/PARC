@@ -1,0 +1,57 @@
+{
+  "method": "ascsa",
+  "paper_source": "Singh & Kumar (2026), IEEE TSE, DOI: 10.1109/TSE.2026.3667334",
+  "code_source": "Migrated verified reproduction from C:\\Users\\<USER>\\Desktop\\newidea1\\experiments\\ascsa_reference.py (includes ascsa_eigensolver_fix_20261119)",
+  "code_sha256": {
+    "run.py": "5d1f6190bb0336622636a5006221c546adc678c275a7f43371e484ccbe14dd8b",
+    "ascsa_reference_from_newidea1.py": "911a3d0b5a9e30274926ee84a47239d76a0492de5672ab5479ec316bcc18b73d"
+  },
+  "manifest_path": "C:\\CPDP_Dataset\\processed\\cpdp_expanded_v22\\project_manifest.json",
+  "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+  "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+  "splits_dir": ".\\outputs\\experiment22_target_epochs\\results\\splits",
+  "targets": [
+    "ivy",
+    "jedit",
+    "synapse",
+    "xalan",
+    "camel",
+    "lucene",
+    "poi",
+    "velocity",
+    "xerces",
+    "eclipse_jdt_core",
+    "equinox",
+    "mylyn",
+    "pde_ui",
+    "broadleaf_commerce",
+    "ceylon_ide_eclipse",
+    "hazelcast",
+    "mapdb",
+    "mcmmo",
+    "orientdb"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "paper_hyperparams": {
+    "top_k": 5,
+    "hidden_dims": [
+      128,
+      128
+    ],
+    "dropout": 0.2,
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "mmd_weight": 0.5,
+    "max_clusters": 30
+  },
+  "metric_schema": "OSA-60 shared static metrics",
+  "recall_20pct_loc_rule": "Descending continuous score, tie-break (loc, class_uid), greedy prefix cum_loc <= 0.20 * total_loc",
+  "elapsed_sec": 7228.6
+}

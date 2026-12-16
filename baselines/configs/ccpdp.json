@@ -1,0 +1,46 @@
+{
+  "method": "ccpdp",
+  "paper_source": "SCITEPRESS 2024: https://www.scitepress.org/Papers/2024/126173/126173.pdf",
+  "code_source": "Migrated verified reproduction from C:\\Users\\<USER>\\Desktop\\newidea1\\experiments\\paper_math.py & paper_baseline_support.py",
+  "code_sha256": {
+    "run.py": "c051cc1e17436a6956a25245675238f06fd42b465ee4ccb88f774b75ba483ba9",
+    "paper_math_from_newidea1.py": "3885b168bd76c5a789b933b702c343d6380649fcf0740a346c5e7bb01c364e4a"
+  },
+  "manifest_path": "C:\\CPDP_Dataset\\processed\\cpdp_expanded_v22\\project_manifest.json",
+  "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+  "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+  "splits_dir": ".\\outputs\\experiment22_target_epochs\\results\\splits",
+  "targets": [
+    "ivy",
+    "jedit",
+    "synapse",
+    "xalan",
+    "camel",
+    "lucene",
+    "poi",
+    "velocity",
+    "xerces",
+    "eclipse_jdt_core",
+    "equinox",
+    "mylyn",
+    "pde_ui",
+    "broadleaf_commerce",
+    "ceylon_ide_eclipse",
+    "hazelcast",
+    "mapdb",
+    "mcmmo",
+    "orientdb"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "n_estimators": 100,
+  "tuning": "source_val",
+  "metric_schema": "OSA-60 shared static metrics",
+  "recall_20pct_loc_rule": "Descending continuous score, tie-break (loc, class_uid), greedy prefix cum_loc <= 0.20 * total_loc",
+  "elapsed_sec": 7993.49
+}

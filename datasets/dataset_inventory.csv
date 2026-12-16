@@ -1,0 +1,20 @@
+project_id,ecosystem,project_name,version,num_classes,num_defective,defect_rate_pct
+ivy,PROMISE,Ivy,2.0,352,40,11.4
+jedit,PROMISE,jEdit,4.1,312,79,25.3
+synapse,PROMISE,Synapse,1.2,256,86,33.6
+xalan,PROMISE,Xalan,2.4.0,723,110,15.2
+camel,PROMISE,Camel,1.6.0,927,188,20.3
+lucene,PROMISE,Lucene,2.4,339,203,59.9
+poi,PROMISE,POI,2.5.1,385,248,64.4
+velocity,PROMISE,Velocity,1.6.1,228,78,34.2
+xerces,PROMISE,Xerces,1.3.0,453,69,15.2
+eclipse_jdt_core,BugPrediction,Eclipse JDT Core,3.4,997,206,20.7
+equinox,BugPrediction,Equinox,3.4,319,126,39.5
+mylyn,BugPrediction,Mylyn,3.1,1405,209,14.9
+pde_ui,BugPrediction,PDE UI,3.4.1,1491,208,14.0
+broadleaf_commerce,GitHub,Broadleaf Commerce,3.0.10,1494,288,19.3
+ceylon_ide_eclipse,GitHub,Ceylon IDE Eclipse,1.1.0,954,58,6.1
+hazelcast,GitHub,Hazelcast,3.3-EA,2385,336,14.1
+mapdb,GitHub,MapDB,0.9.6,251,37,14.7
+mcmmo,GitHub,mcMMO,1.4.06,250,57,22.8
+orientdb,GitHub,OrientDB,1.6.2,1512,249,16.5

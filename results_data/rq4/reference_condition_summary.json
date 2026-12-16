@@ -1,0 +1,29 @@
+{
+  "n_projects": 19,
+  "n_classes": 15033,
+  "n_supported_classes": 11065,
+  "pooled_class_coverage": 0.7360473624692343,
+  "gate": "any role comparable on both sides; comparable iff state is Present(0) or Absent_Observed(1)",
+  "support": "number of independent peer-class groups containing at least one valid pair; averaged over valid queries",
+  "class_coverage_range": [
+    0.36254980079681276,
+    0.9235412474849095
+  ],
+  "query_support_range": [
+    3.691439322671684,
+    6.601704068162727
+  ],
+  "correlations": {
+    "valid_comparison_class_coverage": {
+      "spearman_rho": -0.10175438596491228,
+      "two_sided_p_unadjusted_descriptive_only": 0.6785046196387318
+    },
+    "mean_valid_peer_classes_per_supported_query": {
+      "spearman_rho": 0.15438596491228068,
+      "two_sided_p_unadjusted_descriptive_only": 0.5279958428489308
+    }
+  },
+  "interpretation": "Exploratory project-level associations; no causal or monotonic benefit claim. No new training.",
+  "main_metric_source": ".\\PARC_main_19projects_5seed_mean.csv",
+  "absolute_metric_source": ".\\outputs\\PARC_figure_csvs_20261211\\RQ2_RQ3_ablations_19projects_mean.csv"
+}

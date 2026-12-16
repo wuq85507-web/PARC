@@ -1,0 +1,36 @@
+{
+  "method": "codebert",
+  "package_type": "merged_evaluation_export",
+  "status": "complete",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "n_projects": 19,
+  "n_folds": 95,
+  "common_identity": {
+    "method": "codebert",
+    "original_core_sha256": "18abd81b7d3e40d857a480fca7973011b9907672f1dc47e09c6ffb54a2ad2ae4",
+    "manifest_sha256": "79a9aa840ed4a1dcb1c3b86e39c8e5f97c42ce7314df96c1c8cb0e1047baee4f",
+    "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+    "params": {
+      "manifest": "/content/cpdp_work/data/project_manifest.json",
+      "splits_dir": "/content/cpdp_work/data/splits",
+      "cache_dir": "/content/cpdp_work/cache/codebert",
+      "model_name": "microsoft/codebert-base",
+      "max_length": 512,
+      "epochs": 20,
+      "patience": 2,
+      "micro_batch_size": 16,
+      "grad_accum": 2,
+      "lr": 1e-05,
+      "smoke_test": false,
+      "eval_batch_size": 32,
+      "gradient_checkpointing": false
+    }
+  },
+  "training_performed_during_merge": false
+}

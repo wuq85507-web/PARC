@@ -1,0 +1,52 @@
+Results Data Notes
+==================
+
+All metric scores in the paper are reported as percentages (0-100); some raw CSV
+files store proportions in [0, 1] and are converted to percentages by
+analysis/verify_paper_tables.py.
+
+1. rq1/
+   - rq1_9methods_19projects_all.csv:
+     Project-level scores for all 9 methods across the 19 target projects
+     (5-seed means for stochastic supervised methods; deterministic single-pass
+     scores for LR and zero-shot Qwen3-8B).
+   - rq1_9methods_overall_summary.csv:
+     Macro-average scores across the 19 projects (Table III).
+   - rq1_9methods_by_ecosystem.csv:
+     Descriptive macro averages broken down by PROMISE (9), BugPrediction (4),
+     and GitHub (6) (Table IV and Fig. 5).
+   - rq1_9methods_wilcoxon_bh.csv:
+     Complete 48-pair RQ1 statistical tests (6 metrics x 8 external baselines),
+     reporting macro difference, Win/Tie/Lose counts (tie tolerance 1e-4),
+     BH-adjusted Wilcoxon q-values, and Cliff's delta (Table S2).
+   - rq1_9methods_friedman.json:
+     Six-metric Friedman omnibus statistics and BH-adjusted q-values (Table III).
+   - qwen3_8b_diagnostics.csv:
+     Per-project confusion-matrix counts, alert rates, and false-positive rates
+     for zero-shot Qwen3-8B (Section S2).
+
+2. rq2_rq3/
+   - six_metric_ablation_overall.csv:
+     Macro averages for full PARC and the five controlled ablation variants
+     (Table V).
+   - rq23_full_vs_ablations_30_tests.csv:
+     Paired Wilcoxon/BH tests and Cliff's delta for all 30 Full-vs-ablation
+     comparisons (6 metrics x 5 variants).
+   - project_pairs_570.csv / q_bh_matrix.csv / per_project_metrics.csv:
+     Project-level paired differences and per-seed records supporting Figs. 6-8.
+   - rq3_target_behavior.json:
+     Summary diagnostics for Abs-Only, Rel-Only, and Unmatched-Peer.
+
+3. rq4/
+   - runtime_by_project.csv / runtime_repeats.csv / runtime_component_profile.csv:
+     Online cached target prediction latency across 19 projects (5 timed repeats
+     on one NVIDIA Tesla T4 GPU; Fig. 10 and Table S4).
+   - environment_and_shared_setup.json:
+     Hardware, software stack, and one-time cache loading measurements.
+   - reference_conditions_by_project.csv / reference_conditions_by_class.csv:
+     Valid-comparison coverage, independent peer support, and exact seed-42
+     class-level logits (logit_abs, delta_logit_rel, logit_full, p_abs, p_full)
+     across all 15,033 classes (Fig. 11 and exact zero-residual fallback audit).
+   - fallback_gate_audit.json / reference_condition_summary.json:
+     Verification that all 3,968 unreferenced classes yield strictly zero
+     relative residuals.

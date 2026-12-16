@@ -1,0 +1,52 @@
+{
+  "method": "sse",
+  "runtime": "memory_safe_v1",
+  "identity": {
+    "original_core_sha256": "c033b57bb10f6ad7b8119fddca890386106e68dd938987a181b9af57d2fae633",
+    "records_sha256": "2fd4eda655e1382f623d130868e60859a46db413bbe4f2dff9d6c3b4c31c74f3",
+    "manifest_sha256": "e4a868021f1ead73e7ff115d5f4c04991e99d4cf4b8972dac73c9e800eeec32e",
+    "cache_version": "sse_paper_v2_cfr_abspaths_dfg427_85",
+    "cache_model_name": "microsoft/graphcodebert-base",
+    "cache_size": 13742209925,
+    "cache_mtime_ns": 1796631757987269900,
+    "epochs": 5,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "lr": 5e-05,
+    "mmd_weight": 1.0,
+    "mmd_gamma": 5.0,
+    "smoke_test": false
+  },
+  "run_signature": "f939798c7317e5ceddf86649c2bee57b87008a25dcf70ebc5ea8b72d54fc6da7",
+  "targets": [
+    "ivy",
+    "jedit",
+    "synapse",
+    "xalan",
+    "camel",
+    "lucene",
+    "poi",
+    "velocity",
+    "xerces",
+    "eclipse_jdt_core",
+    "equinox",
+    "mylyn",
+    "pde_ui",
+    "broadleaf_commerce",
+    "ceylon_ide_eclipse",
+    "hazelcast",
+    "mapdb",
+    "mcmmo",
+    "orientdb"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "status": "running",
+  "cache_loading": "torch.load mmap=True",
+  "fast_paths_requested": true
+}
